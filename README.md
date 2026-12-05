@@ -60,7 +60,7 @@ The largest runs (`val_rq3_extended.py`, `paris_release_size.py`) take hours.
 | Fig. S10 | `val_abstraction_budget.py`, `replot_abstraction_budget.py` | `data/paris/val_abstraction_budget.csv`, `figures/fig_abstraction_budget_semantic.png` |
 | Table S4 | `val_abstraction_smoothing.py` | `data/paris/val_abstraction_smoothing*.csv` |
 | Table S10, Tables S11, S12 | `val_abstraction_ngrams.py`, `make_supp_tex.py` | `data/paris/val_abstraction_ngrams*.csv`, `paper_tables/` |
-| Classifier two-sample test (supplement, new section; number to be set) | `val_abstraction_c2st.py` | `data/paris/val_abstraction_c2st*.csv` |
+| Table S21 (classifier two-sample test, Section S19) | `val_abstraction_c2st.py` | `data/paris/val_abstraction_c2st*.csv` |
 | Mixed-use analysis | `val_mixeduse_downstream.py` | `results/paris/val_mixeduse_downstream.csv` |
 | Table 4, Fig. 4 | `geolife_e1.py` | `figures/fig_geolife_e1.png` |
 | Fig. 5, Tables S5, S6 (RQ2) | `val_rq2.py` | `results/paris/val_rq2_*.csv`, `figures/fig_rq2.png` |
