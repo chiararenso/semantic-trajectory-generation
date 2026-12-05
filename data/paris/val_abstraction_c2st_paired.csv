@@ -1,0 +1,7 @@
+classifier,baseline,d_mean,wilcoxon_p,semantic_wins_of_20
+lr,Grid-Markov,0.2557,1.9073486328125e-06,20
+lr,Cluster-Markov,0.2238,1.9073486328125e-06,20
+lr,Top1-Markov,-0.0416,0.000209808349609375,4
+rf,Grid-Markov,0.0258,9.5367431640625e-06,19
+rf,Cluster-Markov,0.0206,2.6702880859375e-05,18
+rf,Top1-Markov,-0.0303,3.814697265625e-06,1

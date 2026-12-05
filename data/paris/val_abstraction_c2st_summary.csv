@@ -1,0 +1,11 @@
+method,classifier,mean,ci95
+real-vs-real floor,lr,0.5037,0.0192
+real-vs-real floor,rf,0.4949,0.0142
+Grid-Markov,lr,0.8612,0.0067
+Grid-Markov,rf,0.9308,0.006
+Cluster-Markov,lr,0.8292,0.007
+Cluster-Markov,rf,0.9256,0.0045
+MAT-Sum-Markov,lr,0.6054,0.0092
+MAT-Sum-Markov,rf,0.905,0.0063
+Top1-Markov,lr,0.5639,0.0146
+Top1-Markov,rf,0.8747,0.0081
