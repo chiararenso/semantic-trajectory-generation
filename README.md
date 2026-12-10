@@ -4,6 +4,8 @@ Code, intermediate data and result files for the paper
 *Semantic Abstraction for Privacy-Aware Synthetic Mobility Generation* (accompanying manuscript)
 and its Supplementary Material.
 
+Chiara Pugliese, Chiara Renso, Emanuele Carlini, Hanna Kavalionak
+
 Semantic locations are built with the MAT-Sum summarization method (Pugliese et al., SIGSPATIAL 2023), re-implemented here in `semantic_locations.py`.
 
 Every table and figure of the paper and of the supplement is produced by one of the scripts listed below.
