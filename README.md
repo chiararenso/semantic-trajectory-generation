@@ -1,7 +1,7 @@
 # Semantic Abstraction for Privacy-Aware Synthetic Mobility Generation
 
 Code, intermediate data and result files for the paper
-*Semantic Abstraction for Privacy-Aware Synthetic Mobility Generation* (under review)
+*Semantic Abstraction for Privacy-Aware Synthetic Mobility Generation* (accompanying manuscript)
 and its Supplementary Material.
 
 Semantic locations are built with the MAT-Sum summarization method (Pugliese et al., SIGSPATIAL 2023), re-implemented here in `semantic_locations.py`.
